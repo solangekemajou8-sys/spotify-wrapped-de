@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files
+data/*.parquet
+data/*.csv
+data/*.json
+
+# Environment and secrets
+.env
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Power BI temp
+powerbi/*.tmp
