@@ -15,3 +15,5 @@ End-to-end data engineering project inspired by Spotify Wrapped.
 - `scripts/` — reusable scripts
 
 See `VERSIONS_CLOUD.md` for locked tool versions.
+
+Project status: setup in progress.
